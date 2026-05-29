@@ -1,0 +1,4 @@
+Agrega aquí las imágenes para la galería del servicio de bacheo y terracerías.
+Formato recomendado: JPG/WebP.
+Resolución recomendada: 1200x800.
+Nombra las imágenes como foto1bacheo.jpg, foto2bacheo.jpg, etc.

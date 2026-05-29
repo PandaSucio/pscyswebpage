@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Desplazamiento suave al hacer clic en el menú */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Color de selección de texto (cuando arrastras el mouse sobre el texto) */
+::selection {
+  background-color: #f59e0b; /* amber-500 */
+  color: #ffffff;
+}
+
+/* ==========================================
+   DISEÑO PREMIUM PARA LA BARRA DE SCROLL 
+   ========================================== */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a; /* Fondo oscuro slate-900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155; /* Gris slate-700 */
+  border-radius: 10px;
+  border: 2px solid #0f172a; /* Borde oscuro para efecto de margen */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b; /* Naranja amber-500 al pasar el mouse */
+}
+
+/* Quita el molesto brillo azul al tocar botones en celulares */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}

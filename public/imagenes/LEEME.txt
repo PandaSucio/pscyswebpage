@@ -1,0 +1,55 @@
+==========================================================
+INSTRUCCIONES PARA AGREGAR FOTOS DE LOS CARRUSELES — PSCYS
+==========================================================
+
+Cada subcarpeta representa un servicio del sitio.
+Coloca dentro las fotos que quieras mostrar en su carrusel.
+
+ESTRUCTURA RECOMENDADA
+----------------------
+public/imagenes/
+  ├── construccion-comercial/      <- foto1.jpg, foto2.jpg, foto3.jpg ...
+  ├── remodelaciones/              <- foto1.jpg, foto2.jpg, foto3.jpg ...
+  ├── electrificacion/             <- foto1.jpg, foto2.jpg, foto3.jpg ...
+  ├── electrificacion-subterranea/ <- foto1.jpg, foto2.jpg, foto3.jpg ...
+  ├── acabados-especializados/     <- foto1.jpg, foto2.jpg, foto3.jpg ...
+  ├── roofing/                     <- foto1.jpg, foto2.jpg, foto3.jpg ...
+  └── servicios-generales/         <- foto1.jpg, foto2.jpg, foto3.jpg ...
+
+NOMBRES DE LOS ARCHIVOS
+-----------------------
+Usa nombres simples, en minúsculas y SIN espacios ni acentos:
+   foto1.jpg, foto2.jpg, foto3.jpg, foto4.jpg ...
+   (también puedes usar .png o .webp)
+
+FORMATOS ACEPTADOS
+------------------
+.jpg / .jpeg  → recomendado para fotos
+.png          → si necesitas transparencia
+.webp         → la mejor compresión moderna (recomendado para web)
+
+TAMAÑO RECOMENDADO
+------------------
+Ancho: 1200 a 1600 pixeles
+Proporción: 16:9 horizontal (ej. 1600x900)
+Peso por foto: máximo 300 KB (compríme tus fotos en https://squoosh.app)
+
+CÓMO ACTUALIZAR EL CÓDIGO PARA QUE SE MUESTREN
+----------------------------------------------
+Una vez subas tus fotos, abre src/App.jsx y busca la
+constante SERVICE_GALLERY (cerca de la línea 37).
+
+Reemplaza las URLs de Unsplash por las rutas locales:
+
+   'construccion-comercial': [
+     "/imagenes/construccion-comercial/foto1.jpg",
+     "/imagenes/construccion-comercial/foto2.jpg",
+     "/imagenes/construccion-comercial/foto3.jpg",
+   ],
+
+IMPORTANTE: las rutas siempre comienzan con "/imagenes/..."
+NO uses "./public/imagenes/...".  Vite sirve la carpeta
+public/ desde la raíz del sitio.
+
+Puedes poner TANTAS fotos como quieras (3, 5, 8...).
+El carrusel se ajusta solo.
